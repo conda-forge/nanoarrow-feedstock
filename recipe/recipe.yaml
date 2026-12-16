@@ -2,21 +2,21 @@ schema_version: 1
 
 context:
   name: nanoarrow
-  version: "0.9.0"
+  version: "0.10.0"
 
 recipe:
   name: ${{ name }}-split
   version: ${{ version }}
 
 build:
-  number: 7
+  number: 0
 
 outputs:
   - package:
       name: libnanoarrow
     source:
       url: https://github.com/apache/arrow-nanoarrow/archive/refs/tags/apache-arrow-nanoarrow-${{ version }}.tar.gz
-      sha256: 22c3edeaa5cb384c6da091f32a4e1c937779f2d62f84d646028de658b03d4385
+      sha256: 1ca7e1614c10c01f1a1c54f187d1a8373c524cbcda0bf650c9b37721be9d613f
     build:
       script:
         file: build-lib
@@ -46,7 +46,7 @@ outputs:
       name: nanoarrow
     source:
       url: https://pypi.org/packages/source/n/nanoarrow/nanoarrow-${{ version }}.tar.gz
-      sha256: 1ce15bbed8532839347faa78824c5dbd3769bff60661003e34c6fba5dd881bd3
+      sha256: 70758697b6ca333b3612b6dd3496a9bc7cac1c2bb51530fd8402b60a5960adf1
     build:
       script:
         file: build
